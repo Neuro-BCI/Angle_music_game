@@ -2,7 +2,7 @@ class Bar {
   final float W = 100;
   final float H = 10;
 
-  float x = 200;  // バーの中心
+  float x;  // バーの中心
   float y;  // バーの上端
 
   Bar(float y) {

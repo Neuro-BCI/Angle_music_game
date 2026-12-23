@@ -2,7 +2,7 @@ SerialInput input;
 Bar bar;
 
 void setup() {
-  size(1000, 240);
+  fullScreen();
   input = new SerialInput(this, "/dev/ttyACM0", 9600);
   bar = new Bar(200);  // バー上端のY座標
 }
